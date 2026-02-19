@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <group
+        android:name="eye"
+        android:pivotX="60"
+        android:pivotY="60">
+
+        <path
+            android:fillColor="#FFF2F2F2"
+            android:pathData="M20,60c0,-11 18,-20 40,-20s40,9 40,20 -18,20 -40,20 -40,-9 -40,-20z" />
+
+        <path
+            android:fillColor="#FF2E3440"
+            android:pathData="M60,45c8,0 15,7 15,15s-7,15 -15,15 -15,-7 -15,-15 7,-15 15,-15z" />
+    </group>
+</vector>

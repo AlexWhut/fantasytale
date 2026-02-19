@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="town_sky_start">#FF4C6EF5</color>
+    <color name="town_sky_end">#FFB5D0FF</color>
+    <color name="forest_start">#FF0B3D2E</color>
+    <color name="forest_end">#FF1E7F4F</color>
+    <color name="dragon_start">#FF1B1B2A</color>
+    <color name="dragon_end">#FF5C2D2D</color>
+</resources>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1a1a2e"
+    tools:context="com.onfu.fantasytale.MenuActivity">
+
+    <!-- Fondo -->
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg"
+        android:alpha="0.4"
+        android:contentDescription="Fondo menú"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Botón Volumen (esquina superior derecha) -->
+    <ImageView
+        android:id="@+id/btn_volume"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="12dp"
+        android:padding="8dp"
+        android:src="@android:drawable/ic_lock_silent_mode_off"
+        android:contentDescription="Volumen"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Logo del Juego -->
+    <ImageView
+        android:id="@+id/menu_logo"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_marginTop="40dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="Logo"
+        android:src="@drawable/logo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Título del Juego -->
+    <TextView
+        android:id="@+id/menu_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="serif"
+        android:text="La Leyenda de Aldric"
+        android:textColor="@android:color/white"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/menu_logo" />
+
+    <!-- Mejor Honor -->
+    <TextView
+        android:id="@+id/tv_best_honor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="#FFD700"
+        android:textSize="14sp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/menu_title" />
+
+    <!-- Contenedor de Botones -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginTop="32dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_best_honor">
+
+        <!-- Botón Episodio 1 -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_episode_1"
+            style="@style/MedievalButtonMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="⚔️ Episodio 1: El Llamado" />
+
+        <!-- Botón Episodio 2 -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_episode_2"
+            style="@style/MedievalButtonMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="🔒 Episodio 2: Próximamente"
+            android:enabled="false"
+            android:alpha="0.5" />
+
+        <!-- Botón Episodio 3 -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_episode_3"
+            style="@style/MedievalButtonMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="🔒 Episodio 3: Próximamente"
+            android:enabled="false"
+            android:alpha="0.5" />
+
+        <!-- Botón Créditos -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_credits"
+            style="@style/MedievalButtonMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📜 Créditos" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

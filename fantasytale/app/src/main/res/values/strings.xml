@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">La Leyenda de Aldric</string>
+    <string name="scene_town_title">El heroe despierta</string>
+    <string name="scene_forest_title">El bosque encantado</string>
+    <string name="scene_dragon_title">El dragon observa</string>
+    <string name="scene_next">Siguiente</string>
+    <string name="scene_back">Atras</string>
+    <string name="scene_restart">Reiniciar</string>
+    <string name="scene_town_hero_desc">Heroe en el pueblo</string>
+    <string name="scene_forest_firefly_desc">Luciernaga</string>
+    <string name="scene_dragon_eye_desc">Ojo del dragon</string>
+    <string name="scene_background_desc">Fondo de escena</string>
+    <string name="scene_character_desc">Personaje de escena</string>
+</resources>

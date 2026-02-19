@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/hud_background"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Título decorativo -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚔️ CRÉDITOS ⚔️"
+        android:textColor="#FFD700"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:fontFamily="serif"
+        android:gravity="center"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="4"
+        android:paddingBottom="8dp" />
+
+    <!-- Separador dorado -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="#B8860B"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Creador principal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/hud_stat_bg"
+        android:padding="16dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🛡️ CREADOR"
+            android:textColor="#B8860B"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:letterSpacing="0.15"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Alex Whut"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:shadowColor="#000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="3" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Diseño · Desarrollo · Narrativa"
+            android:textColor="#AAAAAA"
+            android:textSize="12sp"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:paddingTop="4dp" />
+
+    </LinearLayout>
+
+    <!-- Juego -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/hud_stat_bg"
+        android:padding="14dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📖 OBRA"
+            android:textColor="#B8860B"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:letterSpacing="0.15"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="La Leyenda de Aldric"
+            android:textColor="#FFD700"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Una historia interactiva de honor, oro y valentía"
+            android:textColor="#CCCCCC"
+            android:textSize="12sp"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:paddingTop="4dp" />
+
+    </LinearLayout>
+
+    <!-- Año -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="© 2026 — FantasyTale"
+        android:textColor="#888888"
+        android:textSize="11sp"
+        android:fontFamily="serif"
+        android:gravity="center"
+        android:paddingTop="8dp" />
+
+</LinearLayout>
